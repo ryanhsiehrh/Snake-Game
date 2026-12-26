@@ -1,6 +1,6 @@
 # RISC-V Snake Game (Embedded C)
 
-A bare-metal Snake game written in C for a Nios V (RISC-V RV32) computer system, driving a VGA pixel buffer, push buttons, hardware timer (`MTIME`), and 7-segment displays. Runs on DE10-Lite / DE1-SoC FPGA hardware or in [CPUlator](http://cpulator.01xz.net).
+A bare-metal Snake game written in C for a Nios V (RISC-V RV32) computer system, driving a VGA pixel buffer, push buttons, hardware timer (`MTIME`), and 7-segment displays. Runs on DE10-Lite / DE1-SoC FPGA hardware or in [CPUlator](http://cpulator.01xz.net). Built as a UBC course lab.
 
 ## Features
 - **VGA Rendering & Collision:** Direct memory-mapped reads/writes to the VGA pixel buffer for the white border, fixed obstacle, red snake body, and green food pellets.
